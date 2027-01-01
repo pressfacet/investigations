@@ -6,7 +6,7 @@ INVESTIGATION NO. 001 2026.12.15
 
 # BBC headlines downplayed Jacky Liang’s Chinese identity
 
-In 166 stories across 14 outlets, which made the headline more often — Jacky Liang’s occupation, his Chinese identity, or the political reaction?
+14 outlets · 166 stories · Compare
 
 Mourners with white flowers and a portrait of Jacky Liang in Brooklyn · 2026.12.12 [© Yang Li](https://commons.wikimedia.org/wiki/File:Community_Candlelight_Vigil_after_the_Killing_of_Jacky_Jie_Cai_Liang_-_Fort_Hamilton_Parkway,_Brooklyn,_New_York_City_-_2026-12-12_-_004.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
@@ -14,7 +14,9 @@ On Lafayette Street in Manhattan, artist André Trenier painted a [memorial mura
 
 Liang died on December 4 after an attack in a Brooklyn subway station. A headline often has space for just a few words about him. Which words did editors choose?
 
-01 / BBC
+In 166 stories across 14 outlets, which made the headline more often: Jacky Liang’s occupation, his Chinese identity, or the political reaction?
+
+01
 
 ## BBC named his occupation, left out his Chinese identity
 
@@ -46,7 +48,7 @@ The gap narrows with another version. [A December 6 story](https://www.bbc.com/n
 
 This is a critique of emphasis. None of the 11 Guardian headlines identified Liang as Chinese either. This single case cannot establish systematic discrimination.
 
-02 / AP × ABC
+02
 
 ## AP named his Chinese identity twice. ABC never did.
 
@@ -64,7 +66,7 @@ Matching rules and counterexample
 
 Match ABC wireStory URLs by development, byline, lead and date. On December 7, China referred to the origin of a protest. On December 9 bylines matched and ABC preceded the sampled AP page. Byline combinations differed on the 12th. Count each outlet version once, not as independent reporting.
 
-03 / FOX NEWS
+03
 
 ## Reactions account for 83% of Fox’s extra coverage
 
@@ -102,7 +104,7 @@ Portrait and flowers inside Fort Hamilton Parkway station · 2026.12.12 [© Yang
 
 When covering a rally for Asian safety, editors should tell readers in the headline who is speaking and what they are asking for.
 
-001 Jacky Liang
+NO. 001 Back to the text
 
 OutletsTimelineMethodsSources
 
