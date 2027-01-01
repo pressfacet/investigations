@@ -1,0 +1,1382 @@
+{
+ "report": "https://pressfacet.com/checks/four-in-five-2026-12-30/",
+ "caption": {
+  "zh": "先看 2026 年标题报了具体比例的 17 家媒体，哪一家没写是从多少起里算的。展开后是三年全部 65 篇英文报道，同一篇通讯社稿只算一次，另有 9 条对照文字，不计篇数。报道取自每年年报发布当天起的四天内。空白表示不适用，或正文没写总数。2026 年按当时的版本记录，Standard Topic 后来改了标题，《世界报》只读到开头。",
+  "en": "It opens on the 17 outlets whose 2026 headlines gave a specific share. Which one leaves out the total? Expand for all 65 English stories from three years, one per agency text, plus 9 context rows that are not counted as stories. Stories date from the four days from each report's release. A blank means not applicable, or no total in the body. 2026 versions are as recorded then: Standard Topic has since changed its headline, and only the opening of Le Monde could be read."
+ },
+ "columns": [
+  {
+   "key": "year",
+   "zh": "年报年份",
+   "en": "Review year",
+   "type": "choice",
+   "values": {
+    "y2024": {
+     "zh": "2024",
+     "en": "2024"
+    },
+    "y2025": {
+     "zh": "2025",
+     "en": "2025"
+    },
+    "y2026": {
+     "zh": "2026",
+     "en": "2026"
+    }
+   }
+  },
+  {
+   "key": "share",
+   "zh": "主标题里的事件占比",
+   "en": "Event share in headline",
+   "type": "choice",
+   "values": {
+    "exact": {
+     "zh": "具体比例",
+     "en": "Numerical share"
+    },
+    "general": {
+     "zh": "多数",
+     "en": "Most"
+    },
+    "none": {
+     "zh": "未报比例",
+     "en": "No share"
+    }
+   }
+  },
+  {
+   "key": "den",
+   "zh": "标题写了研究总数？",
+   "en": "Headline gives the total studied?",
+   "type": "bool"
+  },
+  {
+   "key": "scope",
+   "zh": "标题说明是“研究过的”？",
+   "en": "Headline says \"studied\"?",
+   "type": "bool"
+  },
+  {
+   "key": "w24",
+   "zh": "2024 年，怎么称呼那 29 起？",
+   "en": "What the 29 events of 2024 are called",
+   "type": "choice",
+   "values": {
+    "studied": {
+     "zh": "研究过的",
+     "en": "Studied"
+    },
+    "ranked": {
+     "zh": "最严重的",
+     "en": "Most severe"
+    },
+    "absent": {
+     "zh": "没写 29 起",
+     "en": "No 29 in body"
+    }
+   }
+  },
+  {
+   "key": "where",
+   "zh": "2026 年，在哪先看到 24 起？",
+   "en": "First mention of 24 in 2026",
+   "type": "choice",
+   "values": {
+    "title": {
+     "zh": "主标题",
+     "en": "Headline"
+    },
+    "first": {
+     "zh": "正文首句",
+     "en": "First sentence"
+    },
+    "later": {
+     "zh": "正文首句之后",
+     "en": "Later in body"
+    },
+    "outside": {
+     "zh": "仅题下导语",
+     "en": "Summary only"
+    }
+   }
+  },
+  {
+   "key": "p",
+   "zh": "正文第几段写出研究总起数？",
+   "en": "First body paragraph with sample size",
+   "type": "number"
+  }
+ ],
+ "rows": [
+  {
+   "id": "UK",
+   "outlet": "The Independent",
+   "title": "Year of deadly weather: Climate change added 41 extra heat days and supercharged disasters",
+   "url": "https://www.independent.co.uk/climate-change/news/2024-climate-change-heatwaves-hurricanes-storms-b2670536.html",
+   "published": "2024-12-30T06:53:55Z",
+   "focus": true,
+   "cells": {
+    "year": "y2024",
+    "share": "none",
+    "den": null,
+    "scope": false,
+    "w24": "ranked",
+    "where": null,
+    "p": 2
+   },
+   "quote": "The world suffered an extra 41 days of dangerous heat in 2024 […] 26 of the 29 most severe disasters this year"
+  },
+  {
+   "id": "R05",
+   "outlet": "The Independent",
+   "title": "Four in five extreme weather events in 2026 linked to climate crisis, study shows",
+   "url": "https://www.independent.co.uk/climate-change/news/extreme-weather-2026-nepal-floods-indonesia-wildfires-b3109511.html",
+   "published": "2026-12-29T12:03:28Z",
+   "focus": true,
+   "cells": {
+    "year": "y2026",
+    "share": "exact",
+    "den": false,
+    "scope": false,
+    "w24": null,
+    "where": "later",
+    "p": 3
+   },
+   "quote": "four in five extreme weather events in 2026 […] 3:24 events chosen from 142 that met the WWA’s criteria"
+  },
+  {
+   "id": "R35",
+   "outlet": "Al Jazeera",
+   "title": "Climate change linked to 19 of 24 extreme weather events in 2026: Report",
+   "url": "https://www.aljazeera.com/amp/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report",
+   "published": "2026-12-29T06:25:22Z",
+   "cells": {
+    "year": "y2026",
+    "share": "exact",
+    "den": true,
+    "scope": false,
+    "w24": null,
+    "where": "title",
+    "p": 8
+   },
+   "quote": "most of the extreme weather events that scientists studied […] 7:142 events severe enough to consider for study | 8:examined 24 in depth"
+  },
+  {
+   "id": "R11",
+   "outlet": "Okay News",
+   "title": "Climate Change Influenced 19 of 24 Extreme Weather Events Studied in 2026",
+   "url": "https://www.okaynews.com/climate-change-extreme-weather-events-2026-world-weather-attribution/",
+   "published": "2026-12-29",
+   "cells": {
+    "year": "y2026",
+    "share": "exact",
+    "den": true,
+    "scope": true,
+    "w24": null,
+    "where": "title",
+    "p": 1
+   },
+   "quote": "19 of 24 extreme weather events studied across six continents […] 1:19 of 24 … studied | 2:selected heatwaves … rather than a count of all disasters worldwide"
+  },
+  {
+   "id": "A16",
+   "outlet": "Associated Press",
+   "title": "Climate change added 41 days of dangerous heat around world in 2024",
+   "url": "https://apnews.com/article/06157ede7ea4a22ea6431f135cda275f",
+   "published": "2024-12-27",
+   "cells": {
+    "year": "y2024",
+    "share": "none",
+    "den": null,
+    "scope": false,
+    "w24": "studied",
+    "where": null,
+    "p": 11
+   },
+   "quote": "People around the world suffered an average of 41 extra days […] The researchers closely examined 29 extreme weather events"
+  },
+  {
+   "id": "B14",
+   "outlet": "Associated Press",
+   "title": "2025 was one of three hottest years on record, scientists say",
+   "url": "https://apnews.com/article/1e9028da87e518382482e21fef3cfeee",
+   "published": "2025-12-29",
+   "cells": {
+    "year": "y2025",
+    "share": "none",
+    "den": null,
+    "scope": false,
+    "w24": null,
+    "where": null,
+    "p": 7
+   },
+   "quote": "Climate change worsened by human behavior made 2025 one of the three hottest years […] Of those, they closely analyzed 22"
+  },
+  {
+   "id": "HI",
+   "outlet": "The Hindu · PTI",
+   "title": "Climate change led to 41 additional days of extreme heat in 2024: new report",
+   "url": "https://www.thehindu.com/sci-tech/energy-and-environment/climate-change-led-to-41-additional-days-of-extreme-heat-in-2024-new-report/article69032507.ece",
+   "published": "2024-12-27T07:42:40Z",
+   "cells": {
+    "year": "y2024",
+    "share": "none",
+    "den": null,
+    "scope": false,
+    "w24": "studied",
+    "where": null,
+    "p": 3
+   },
+   "quote": "Due to climate change, the world experienced an average of 41 more days […] identified 219 extreme weather events in 2024 and studied 29 of them"
+  },
+  {
+   "id": "A8",
+   "outlet": "Euronews",
+   "title": "Climate change added 41 days of dangerous heat in 2024 and caused 'unrelenting suffering'",
+   "url": "https://www.euronews.com/2024/12/27/climate-change-added-41-days-of-dangerous-heat-in-2024-and-caused-unrelenting-suffering",
+   "published": "2024-12-27T06:09:46Z",
+   "cells": {
+    "year": "y2024",
+    "share": "none",
+    "den": null,
+    "scope": false,
+    "w24": "studied",
+    "where": null,
+    "p": 4
+   },
+   "quote": "The world experienced an average of 41 extra days […] 26 of the 29 weather events studied"
+  },
+  {
+   "id": "R02",
+   "outlet": "Pakistan TV Global",
+   "title": "Climate Change Drove Most Major Weather Extremes In 2026, Report Finds",
+   "url": "https://www.pakistantvglobal.com/newsdetail/climate-change-drove-most-major-weather-extremes-in-2026-report-finds",
+   "published": "2026-12-29T09:46:54Z",
+   "cells": {
+    "year": "y2026",
+    "share": "general",
+    "den": null,
+    "scope": false,
+    "w24": null,
+    "where": "later",
+    "p": 2
+   },
+   "quote": "the majority of major extreme weather events examined in 2026 […] 2:19 of the 24 extreme weather events studied across six continents"
+  },
+  {
+   "id": "R49",
+   "outlet": "Tamrah News",
+   "title": "Climate Change Worsened 19 of 24 Extreme Weather Events in 2026",
+   "url": "https://tamrahnews.com/climate-change-extreme-weather-2026-review/",
+   "published": "2026-12-30T12:26:52Z",
+   "cells": {
+    "year": "y2026",
+    "share": "exact",
+    "den": true,
+    "scope": false,
+    "w24": null,
+    "where": "title",
+    "p": 1
+   },
+   "quote": "most of the extreme weather of 2026 […] 1:Of the 24 events its researchers studied … 19 | 6:That filter caught 142 events | 7:From those … picked 24"
+  },
+  {
+   "id": "R27",
+   "outlet": "News Ghana",
+   "title": "Climate change amplified 19 of 24 extreme weather events",
+   "url": "https://newsghana.com.gh/climate-change-amplified-19-of-24-extreme-weather-events/",
+   "published": "2026-12-30",
+   "cells": {
+    "year": "y2026",
+    "share": "exact",
+    "den": true,
+    "scope": false,
+    "w24": null,
+    "where": "title",
+    "p": 1
+   },
+   "quote": "19 of the 24 extreme weather events investigated by an international research network […] 1:19 of the 24 extreme weather events investigated | 后续文字：a selected group of extreme events examined by the researchers"
+  },
+  {
+   "id": "R31",
+   "outlet": "RFI",
+   "title": "Floods, fires and record heat mark a year of extremes from Africa to Europe",
+   "url": "https://www.rfi.fr/en/environment/20261231-floods-fires-and-record-heat-mark-a-year-of-extremes-from-africa-to-europe-wwa",
+   "published": "2026-12-31T09:19:39Z",
+   "cells": {
+    "year": "y2026",
+    "share": "none",
+    "den": null,
+    "scope": false,
+    "w24": null,
+    "where": "outside",
+    "p": null
+   },
+   "quote": "In Mozambique, flooding affected more than 700,000 people in January. […] 19 of the 24 extreme weather events examined"
+  },
+  {
+   "id": "GU",
+   "outlet": "The Guardian",
+   "title": "Climate crisis exposed people to extra six weeks of dangerous heat in 2024",
+   "url": "https://www.theguardian.com/environment/2024/dec/27/climate-crisis-dangerous-heat-2024",
+   "published": "2024-12-27T05:00:02Z",
+   "cells": {
+    "year": "y2024",
+    "share": "none",
+    "den": null,
+    "scope": false,
+    "w24": "absent",
+    "where": null,
+    "p": null
+   },
+   "quote": "The climate crisis caused an additional six weeks of dangerously hot days"
+  },
+  {
+   "id": "C0",
+   "outlet": "The Brussels Times",
+   "title": "Climate change caused an average of 41 extra 'dangerous heat days' this year",
+   "url": "https://www.brusselstimes.com/1370269/climate-change-caused-an-average-of-41-extra-dangerous-heat-days-this-year",
+   "published": "2024-12-29",
+   "cells": {
+    "year": "y2024",
+    "share": "none",
+    "den": null,
+    "scope": false,
+    "w24": "studied",
+    "where": null,
+    "p": 8
+   },
+   "quote": "Climate change caused 41 extra dangerous heat days in 2024 […] of which 29 were closely studied"
+  },
+  {
+   "id": "C7",
+   "outlet": "Earth.org",
+   "title": "Climate Change Added 41 Additional Days of ‘Dangerous’ Heat in 2024, Researchers Say Amid Hottest Year on Record",
+   "url": "https://earth.org/climate-change-added-41-additional-days-of-dangerous-heat-in-2024-researchers-say-amid-hottest-year-on-record/",
+   "published": "2024-12-27T05:00:00Z",
+   "cells": {
+    "year": "y2024",
+    "share": "none",
+    "den": null,
+    "scope": false,
+    "w24": "studied",
+    "where": null,
+    "p": 8
+   },
+   "quote": "Climate change has boosted extreme heat globally in 2024 […] the 29 events the group analyzed"
+  },
+  {
+   "id": "E1",
+   "outlet": "The National",
+   "title": "Climate change added six weeks of dangerous heat to 2024 – and more in Middle East",
+   "url": "https://www.thenationalnews.com/climate/2024/12/27/climate-change-added-six-weeks-of-dangerous-heat-to-2024-and-more-in-middle-east/",
+   "published": "2024-12-27T11:46:19Z",
+   "cells": {
+    "year": "y2024",
+    "share": "none",
+    "den": null,
+    "scope": false,
+    "w24": "absent",
+    "where": null,
+    "p": null
+   },
+   "quote": "Climate change created an extra six weeks of dangerous heat"
+  },
+  {
+   "id": "M9",
+   "outlet": "The Straits Times",
+   "title": "Singapore had 122 more dangerous heat days in 2024 due to climate change",
+   "url": "https://www.straitstimes.com/singapore/singapore-experienced-about-122-more-dangerous-heat-days-in-2024-due-to-climate-change",
+   "published": "2024-12-28T04:00:00Z",
+   "cells": {
+    "year": "y2024",
+    "share": "none",
+    "den": null,
+    "scope": false,
+    "w24": "studied",
+    "where": null,
+    "p": 36
+   },
+   "quote": "The impacts of climate change on Singapore’s weather are already being felt […] 26 of the 29 weather events studied by WWA"
+  },
+  {
+   "id": "U8",
+   "outlet": "Anadolu Agency",
+   "title": "Human-induced climate change adds 41 days of dangerous heat in 2024: Report",
+   "url": "https://m.aa.com.tr/en/world/human-induced-climate-change-adds-41-days-of-dangerous-heat-in-2024-report/3435476",
+   "published": "2024-12-27",
+   "cells": {
+    "year": "y2024",
+    "share": "none",
+    "den": null,
+    "scope": false,
+    "w24": "studied",
+    "where": null,
+    "p": 4
+   },
+   "quote": "Newly published research indicates that climate change added an average of 41 days […] 26 of the 29 weather events studied"
+  },
+  {
+   "id": "U11",
+   "outlet": "Mint",
+   "title": "Human impact exposed: 41 days of ‘dangerous’ heat linked to climate change in 2024, says report",
+   "url": "https://www.livemint.com/news/india/humancaused-climate-change-fueled-41-days-of-dangerous-heat-in-2024-extreme-weather-fossil-fuel-disasters-11735358641747.html",
+   "published": "2024-12-28T04:30:58Z",
+   "cells": {
+    "year": "y2024",
+    "share": "none",
+    "den": null,
+    "scope": false,
+    "w24": "studied",
+    "where": null,
+    "p": 4
+   },
+   "quote": "Human-caused climate change added an average of 41 days […] 26 of the 29 weather events studied"
+  },
+  {
+   "id": "L1",
+   "outlet": "Outlook Business",
+   "title": "2024: Climate Change Added 41 Days of Dangerous Heat, Scientists Call for Swift Transition",
+   "url": "https://www.outlookbusiness.com/industry/2024-climate-change-added-41-days-of-dangerous-heat-scientists-call-for-swift-transition",
+   "published": "2024-12-27T05:53:21Z",
+   "cells": {
+    "year": "y2024",
+    "share": "none",
+    "den": null,
+    "scope": false,
+    "w24": "studied",
+    "where": null,
+    "p": 6
+   },
+   "quote": "Human-induced climate change added an average of 41 days […] Scientists studied 29 of these events"
+  },
+  {
+   "id": "X7",
+   "outlet": "Hindustan Times",
+   "title": "26 extreme weather events led to 3,700 deaths globally in 2024: Report",
+   "url": "https://www.hindustantimes.com/india-news/26-extreme-weather-events-led-to-3-700-deaths-globally-in-2024-report-101735276037739.html",
+   "published": "2024-12-27T05:07:17Z",
+   "cells": {
+    "year": "y2024",
+    "share": "none",
+    "den": null,
+    "scope": false,
+    "w24": "absent",
+    "where": null,
+    "p": null
+   },
+   "quote": "26 extreme weather events that two climate attribution and research organisations studied […] 219 extreme weather events studied for the report"
+  },
+  {
+   "id": "TI",
+   "outlet": "The Times of India",
+   "title": "Climate change added 41 days of dangerous heat in 2024, caused unrelenting suffering",
+   "url": "https://timesofindia.indiatimes.com/city/chandigarh/climate-change-added-41-days-of-dangerous-heat-in-2024-caused-unrelenting-suffering/articleshow/116710774.cms",
+   "published": "2024-12-27T10:02:00Z",
+   "cells": {
+    "year": "y2024",
+    "share": "none",
+    "den": null,
+    "scope": false,
+    "w24": "studied",
+    "where": null,
+    "p": 4
+   },
+   "quote": "Human-caused climate change added 41 extra days of dangerous heat […] 26 out of 29 of the weather events studied"
+  },
+  {
+   "id": "M4",
+   "outlet": "Fast Company",
+   "title": "Human-caused climate change gave us an extra 41 days of dangerous heat this year",
+   "url": "https://www.fastcompany.com/91253125/climate-change-caused-41-more-days-of-extreme-heat-in-2024",
+   "published": "2024-12-27",
+   "cells": {
+    "year": "y2024",
+    "share": "none",
+    "den": null,
+    "scope": false,
+    "w24": "studied",
+    "where": null,
+    "p": 4
+   },
+   "quote": "This year is set to break the previous year’s record […] The group studied 29 weather events"
+  },
+  {
+   "id": "BA2",
+   "outlet": "The News Mill · ANI",
+   "title": "41 extra days of dangerous heat in 2024 due to climate change, warn scientists",
+   "url": "https://thenewsmill.com/2024/12/41-extra-days-of-dangerous-heat-in-2024-due-to-climate-change-warn-scientists/",
+   "published": "2024-12-27T07:00:42Z",
+   "cells": {
+    "year": "y2024",
+    "share": "none",
+    "den": null,
+    "scope": false,
+    "w24": "studied",
+    "where": null,
+    "p": 5
+   },
+   "quote": "Climate change-induced extreme weather events have claimed over 3,700 lives […] 26 of the 29 weather events studied"
+  },
+  {
+   "id": "B7",
+   "outlet": "Daily Sabah · dpa",
+   "title": "Extreme weather in 2025 intensified by climate change: Report",
+   "url": "https://www.dailysabah.com/life/environment/extreme-weather-in-2025-intensified-by-climate-change-report/amp",
+   "published": "2025-12-31",
+   "cells": {
+    "year": "y2025",
+    "share": "none",
+    "den": null,
+    "scope": false,
+    "w24": null,
+    "where": null,
+    "p": 6
+   },
+   "quote": "Climate change caused many extreme weather events of the past year […] The WWA team examined 22 of the 157 events in depth"
+  },
+  {
+   "id": "D1",
+   "outlet": "Sweden Herald",
+   "title": "This year's extreme weather was amplified by climate change, report finds",
+   "url": "https://swedenherald.com/article/this-years-extreme-weather-was-amplified-by-climate-change-report-finds",
+   "published": "2025-12-30T04:21:00Z",
+   "cells": {
+    "year": "y2025",
+    "share": "none",
+    "den": null,
+    "scope": false,
+    "w24": null,
+    "where": null,
+    "p": 4
+   },
+   "quote": "The annual report from the research network World Weather Attribution […] Of the 22 extreme weather events analyzed more closely"
+  },
+  {
+   "id": "I2",
+   "outlet": "EdPublica",
+   "title": "Climate Extremes in 2025 Exposed Inequality and the Limits of Adaptation, Scientists Warn",
+   "url": "https://edpublica.com/climate-extremes-2025-inequality-report/",
+   "published": "2025-12-30T05:40:41Z",
+   "cells": {
+    "year": "y2025",
+    "share": "none",
+    "den": null,
+    "scope": false,
+    "w24": null,
+    "where": null,
+    "p": 2
+   },
+   "quote": "Extreme weather events intensified across the globe in 2025 […] analysed 22 major extreme weather events in depth"
+  },
+  {
+   "id": "F3",
+   "outlet": "Down To Earth",
+   "title": "El Niño missing, blame fossil fuel for deadlier climate extremes in 2025: WWA",
+   "url": "https://www.downtoearth.org.in/climate-change/el-ni%C3%B1o-missing-blame-fossil-fuel-for-deadlier-climate-extremes-in-2025-wwa",
+   "published": "2025-12-30T06:10:42Z",
+   "cells": {
+    "year": "y2025",
+    "share": "none",
+    "den": null,
+    "scope": false,
+    "w24": null,
+    "where": null,
+    "p": 7
+   },
+   "quote": "Global temperatures remained exceptionally high throughout 2025 […] Of the 22 events analysed in depth"
+  },
+  {
+   "id": "AY0",
+   "outlet": "Down To Earth",
+   "title": "Heatwaves were the deadliest climate disasters in 2025, hitting poorest hardest, WWA finds",
+   "url": "https://www.downtoearth.org.in/climate-change/heatwaves-were-the-deadliest-climate-disasters-in-2025-hitting-poorest-hardest-wwa-finds",
+   "published": "2025-12-30T07:10:06Z",
+   "cells": {
+    "year": "y2025",
+    "share": "none",
+    "den": null,
+    "scope": false,
+    "w24": null,
+    "where": null,
+    "p": 4
+   },
+   "quote": "heatwaves — often described as “silent killers” — were the deadliest climate-related disasters […] Of the 22 events studied in depth"
+  },
+  {
+   "id": "D8",
+   "outlet": "National Herald",
+   "title": "Climate extremes in 2025 pushed millions closer to survival limits: Report",
+   "url": "https://www.nationalheraldindia.com/environment/climate-change-pushed-millions-to-limits-of-adaptation-in-2025-world-weather-attribution",
+   "published": "2025-12-30T13:23:05Z",
+   "cells": {
+    "year": "y2025",
+    "share": "none",
+    "den": null,
+    "scope": false,
+    "w24": null,
+    "where": null,
+    "p": 6
+   },
+   "quote": "Climate change fuelled extreme weather across the world in 2025 […] Of 22 events studied in depth"
+  },
+  {
+   "id": "AI0",
+   "outlet": "The Economic Times · PTI",
+   "title": "Climate extremes in 2025 exposed inequality; millions closer to limits of adaptation: Report",
+   "url": "https://economictimes.indiatimes.com/news/india/climate-extremes-in-2025-exposed-inequality-millions-closer-to-limits-of-adaptation-report/articleshow/126250904.cms",
+   "published": "2025-12-30T10:52:09Z",
+   "cells": {
+    "year": "y2025",
+    "share": "none",
+    "den": null,
+    "scope": false,
+    "w24": null,
+    "where": null,
+    "p": 15
+   },
+   "quote": "Climate change fuelled extreme weather across the world in 2025 […] The team studied 22 of those events in-depth"
+  },
+  {
+   "id": "AP4",
+   "outlet": "Nation.Cymru",
+   "title": "Scientists warn climate extremes hit poor communities hardest in 2025",
+   "url": "https://nation.cymru/news/scientists-warn-climate-extremes-hit-poor-communities-hardest-in-2025",
+   "published": "2025-12-30T08:59:32Z",
+   "cells": {
+    "year": "y2025",
+    "share": "none",
+    "den": null,
+    "scope": false,
+    "w24": null,
+    "where": null,
+    "p": 15
+   },
+   "quote": "continued to disproportionately hit poorer communities in 2025 […] Of the 22 that the team studied in depth"
+  },
+  {
+   "id": "I9",
+   "outlet": "Entrevue",
+   "title": "Climate warming pushes 2025 among the three hottest years ever recorded",
+   "url": "https://entrevue.fr/en/environnement/le-rechauffement-climatique-propulse-2025-parmi-les-trois-annees-les-plus-chaudes-jamais-enregistrees/",
+   "published": "2025-12-30T13:48:00Z",
+   "cells": {
+    "year": "y2025",
+    "share": "none",
+    "den": null,
+    "scope": false,
+    "w24": null,
+    "where": null,
+    "p": 4
+   },
+   "quote": "The year 2025 ranks among the three hottest ever measured […] 157 major phenomena, of which 22 underwent in-depth analyses"
+  },
+  {
+   "id": "R01",
+   "outlet": "Mongabay",
+   "title": "Climate change amplified most extreme weather events studied in 2026",
+   "url": "https://news.mongabay.com/short-article/2026/12/climate-change-amplified-most-extreme-weather-events-studied-in-2026/",
+   "published": "2026-12-29",
+   "cells": {
+    "year": "y2026",
+    "share": "general",
+    "den": null,
+    "scope": true,
+    "w24": null,
+    "where": "later",
+    "p": 6
+   },
+   "quote": "at least 19 major extreme weather events […] 5:142 extreme weather events met the WWA’s criteria | 6:selected 24 events … availability of data"
+  },
+  {
+   "id": "R03",
+   "outlet": "AnewZ",
+   "title": "Climate change drove many of 2026’s worst weather extremes, report finds",
+   "url": "https://anewz.tv/green/climate/28621/climate-change-fuelled-2026s-worst-weather-extremes/news",
+   "published": "2026-12-29T14:00Z",
+   "cells": {
+    "year": "y2026",
+    "share": "none",
+    "den": null,
+    "scope": false,
+    "w24": null,
+    "where": "later",
+    "p": 15
+   },
+   "quote": "many of 2026’s worst weather extremes […] 15:19 of the 24 extreme events it studied"
+  },
+  {
+   "id": "R04",
+   "outlet": "Le Monde English",
+   "title": "Human-caused warming, more than 'super El Niño,' drove 2026's climate disasters",
+   "url": "https://www.lemonde.fr/en/environment/article/2026/12/29/human-caused-warming-more-than-super-el-nino-drove-2026-s-climate-disasters_6815437_114.html",
+   "published": "2026-12-29T11:04Z",
+   "cells": {
+    "year": "y2026",
+    "share": "none",
+    "den": null,
+    "scope": false,
+    "w24": null,
+    "where": "later",
+    "p": 3
+   },
+   "quote": "The year 2026 saw multiple climate disasters […] 3:142 events that met its criteria … study was conducted for 24 of them"
+  },
+  {
+   "id": "R06",
+   "outlet": "ForecastQuant",
+   "title": "World Weather Attribution links climate change to 19 of 24 events in 2026",
+   "url": "https://forecastquant.com/news/world-weather-attribution-2026-climate-change-19-of-24-extreme-events/",
+   "published": "2026-12-29",
+   "cells": {
+    "year": "y2026",
+    "share": "exact",
+    "den": true,
+    "scope": false,
+    "w24": null,
+    "where": "title",
+    "p": 1
+   },
+   "quote": "19 of the 24 extreme weather events that World Weather Attribution studied […] 1:19 of the 24 … studied | 2:picked those 24 from a much longer list … 142 events severe enough"
+  },
+  {
+   "id": "R09",
+   "outlet": "Centroamérica360",
+   "title": "Climate change poses greater challenges for Central American countries, according to report",
+   "url": "https://centroamerica360.com/en/region-en/climate-change-poses-greater-challenges-for-central-american-countries-according-to-report/",
+   "published": "2026-12-29T15:37:47Z",
+   "cells": {
+    "year": "y2026",
+    "share": "none",
+    "den": null,
+    "scope": false,
+    "w24": null,
+    "where": "later",
+    "p": 3
+   },
+   "quote": "Rising temperatures, prolonged droughts, and floods pose challenges […] 3:142 extreme weather events that met their evaluation criteria … Out of the 24 events studied"
+  },
+  {
+   "id": "R12",
+   "outlet": "Wirony",
+   "title": "Climate change linked to 19 of 24 extreme weather events studied in 2026, WWA says",
+   "url": "https://www.wirony.com/world/science/climate-change-linked-to-19-of-24-extreme-weather-events-studied-in-2026-wwa-says/1896-2026-12-29",
+   "published": "2026-12-29T14:33Z",
+   "cells": {
+    "year": "y2026",
+    "share": "exact",
+    "den": true,
+    "scope": true,
+    "w24": null,
+    "where": "title",
+    "p": 1
+   },
+   "quote": "19 of the 24 extreme weather events it studied […] 1:19 of the 24 … it studied | 3:screened 142 events before choosing the 24"
+  },
+  {
+   "id": "R13",
+   "outlet": "Amoledo US",
+   "title": "Scientists assess warming’s role in the weather disasters of 2026",
+   "url": "https://amoledo.com/en/news/127272-6334-scientists-assess-warmings-role-weather-disasters-2026",
+   "published": "2026-12-29",
+   "cells": {
+    "year": "y2026",
+    "share": "none",
+    "den": null,
+    "scope": false,
+    "w24": null,
+    "where": "later",
+    "p": 1
+   },
+   "quote": "has published its annual report on weather disasters in 2026 […] 1:19 of the 24 extreme events they examined | 6:selected 142 significant events for review … rapid studies on 24 of them"
+  },
+  {
+   "id": "R19",
+   "outlet": "EL PAÍS English",
+   "title": "From the Himalayan avalanche to wildfires in Spain and extreme global heat: Climate change shapes 2026",
+   "url": "https://english.elpais.com/climate/2026-12-29/from-the-himalayan-avalanche-to-wildfires-in-spain-and-extreme-global-heat-climate-change-shapes-2026.html",
+   "published": "2026-12-29T13:03Z",
+   "cells": {
+    "year": "y2026",
+    "share": "none",
+    "den": null,
+    "scope": false,
+    "w24": null,
+    "where": "later",
+    "p": 3
+   },
+   "quote": "Human-caused climate change has shaped 2026 […] 3:counted 142 significant extreme events … studied 24 of them"
+  },
+  {
+   "id": "R21",
+   "outlet": "Times Indian",
+   "title": "Assam Floods: Climate Change Probably Played No Role, Report Says",
+   "url": "https://www.timesindian.com/world-news/assam-floods-climate-change-probably-played-no-role-report-says",
+   "published": "2026-12-29T14:30Z",
+   "cells": {
+    "year": "y2026",
+    "share": "none",
+    "den": null,
+    "scope": false,
+    "w24": null,
+    "where": "later",
+    "p": 1
+   },
+   "quote": "probably played no role in this year's floods in Assam […] 1:19 of the 24 extreme weather events it studied | §Does 19 of 24:142 events were severe enough … picked 24"
+  },
+  {
+   "id": "R28",
+   "outlet": "Sigma Earth",
+   "title": "Human Caused Climate Change Intensified At Least 19 Major Extreme Weather Events In 2026, WWA Finds",
+   "url": "https://sigmaearth.com/human-caused-climate-change-intensified-at-least-19-major-extreme-weather-events-in-2026-wwa-finds/",
+   "published": "2026-12-29T14:30:25Z",
+   "cells": {
+    "year": "y2026",
+    "share": "none",
+    "den": null,
+    "scope": false,
+    "w24": null,
+    "where": "later",
+    "p": 1
+   },
+   "quote": "intensified 19 extreme weather events … examined how human-caused global warming influenced major weather extremes […] 1:19 of the 24 events studied in detail | 3:142 extreme weather events that met its criteria | 5:selected 24 events"
+  },
+  {
+   "id": "R29",
+   "outlet": "Terra World News",
+   "title": "Attribution scientists' annual review: climate signal in 19 of 24 extreme events in 2026",
+   "url": "https://terraworldnews.com/en/news/2026/12/29/klima-wwa-jahresbilanz-extremwetter-2026-12-29",
+   "published": "2026-12-29",
+   "cells": {
+    "year": "y2026",
+    "share": "exact",
+    "den": true,
+    "scope": false,
+    "w24": null,
+    "where": "title",
+    "p": 1
+   },
+   "quote": "has taken stock of its work in its annual report for 2026 […] 1:Of the 24 extreme weather events the group analysed"
+  },
+  {
+   "id": "R30",
+   "outlet": "Pakistan Times",
+   "title": "Climate change made April heatwave in Pakistan and northwestern India three times as likely, study finds",
+   "url": "https://www.pakistantimes.com/world-weather-attribution-2026-climate-extremes-pakistan-india-heatwave-22254/",
+   "published": "2026-12-29T22:21Z",
+   "cells": {
+    "year": "y2026",
+    "share": "none",
+    "den": null,
+    "scope": false,
+    "w24": null,
+    "where": "first",
+    "p": 1
+   },
+   "quote": "19 of the 24 extreme weather events examined by World Weather Attribution […] 1:19 of the 24 … examined"
+  },
+  {
+   "id": "R33",
+   "outlet": "The Boston Report",
+   "title": "Climate Change Played a Role in 19 of 24 Extreme Weather Events Studied in 2026, Report Says",
+   "url": "https://thebostonreport.com/2026/12/29/climate-change-19-of-24-extreme-weather-events-2026-report/",
+   "published": "2026-12-29",
+   "cells": {
+    "year": "y2026",
+    "share": "exact",
+    "den": true,
+    "scope": true,
+    "w24": null,
+    "where": "title",
+    "p": 1
+   },
+   "quote": "19 of the 24 extreme weather events that scientists … studied in depth […] 1:19 of the 24 … studied | 2:142 events severe enough … a selection"
+  },
+  {
+   "id": "R37",
+   "outlet": "Pakistan Morning Post",
+   "title": "Climate Change Linked to 19 of 24 Extreme Weather Events Studied in 2026, WWA Report Finds",
+   "url": "https://www.pakistanmorningpost.com/climate-change-19-of-24-extreme-weather-events-2026-wwa-report/",
+   "published": "2026-12-29T08:41:10Z",
+   "cells": {
+    "year": "y2026",
+    "share": "exact",
+    "den": true,
+    "scope": true,
+    "w24": null,
+    "where": "title",
+    "p": 1
+   },
+   "quote": "19 of the 24 extreme weather events studied by scientists […] 1:19 of the 24 … studied | §What attribution:24 events, mainly where data and scientific capacity allowed"
+  },
+  {
+   "id": "R43",
+   "outlet": "Roax News",
+   "title": "Climate change amplified 19 of 24 extreme events studied in 2026",
+   "url": "https://roaxnews.com/climate-change-amplified-19-of-24-extreme-events-studied-in-2026/",
+   "published": "2026-12-29T06:54:58Z",
+   "cells": {
+    "year": "y2026",
+    "share": "exact",
+    "den": true,
+    "scope": true,
+    "w24": null,
+    "where": "title",
+    "p": 1
+   },
+   "quote": "at least 19 of the 24 extreme weather events its researchers examined […] 1:19 of the 24 … examined | 2:142 events that met its threshold | 3:picked 24"
+  },
+  {
+   "id": "R45",
+   "outlet": "Garowe Online",
+   "title": "Climate Change Intensified 19 of 24 Extreme Weather Events Studied in 2026",
+   "url": "https://www.garoweonline.com/en/environment/climate-change/climate-change-intensified-19-of-24-extreme-weather-events-studied-in-2026",
+   "published": "2026-12-30",
+   "cells": {
+    "year": "y2026",
+    "share": "exact",
+    "den": true,
+    "scope": true,
+    "w24": null,
+    "where": "title",
+    "p": 1
+   },
+   "quote": "19 of 24 major extreme weather events analysed in 2026 […] 1:19 of 24 … analysed | 2:142 events … severe enough to consider … examined 24"
+  },
+  {
+   "id": "R46",
+   "outlet": "BRA1 News / Folhapress",
+   "title": "Climate change caused more damage to the weather than El Niño in 2026",
+   "url": "https://www.bra1.news/general/id-761700/climate_change_caused_more_damage_to_the_weather_than_el_nino_in_2026",
+   "published": "2026-12-29T14:30:17Z",
+   "cells": {
+    "year": "y2026",
+    "share": "none",
+    "den": null,
+    "scope": false,
+    "w24": null,
+    "where": "later",
+    "p": 5
+   },
+   "quote": "El Niño is having a very strong impact on the weather […] 5:counted 142 extreme events … Of the 24 it managed to study"
+  },
+  {
+   "id": "R56",
+   "outlet": "TellingPointy",
+   "title": "World Weather Attribution: Human Warming Drove 2026 Extremes",
+   "url": "https://tellingpointy.com/science/world-weather-attribution-human-warming-drove-2026-extremes/",
+   "published": "2026-12-29",
+   "cells": {
+    "year": "y2026",
+    "share": "none",
+    "den": null,
+    "scope": false,
+    "w24": null,
+    "where": "later",
+    "p": 3
+   },
+   "quote": "surpassed the powerful super El Niño as the primary driver […] 3:analysis examined 24 extreme weather occurrences"
+  },
+  {
+   "id": "R57",
+   "outlet": "NRB",
+   "title": "World Weather Attribution ties warming to 19 disasters",
+   "url": "https://nrb.bg/en/world-weather-attribution-ties-warming-to-19-disasters/",
+   "published": "2026-12-29",
+   "cells": {
+    "year": "y2026",
+    "share": "none",
+    "den": null,
+    "scope": false,
+    "w24": null,
+    "where": "first",
+    "p": 1
+   },
+   "quote": "annual review of 24 major extreme weather events … intensified 19 of them […] 1:annual review of 24 major extreme weather events"
+  },
+  {
+   "id": "R07",
+   "outlet": "Geo News",
+   "title": "Final chance to prevent irreversible climate damage slipping away, scientists warn",
+   "url": "https://www.geo.tv/latest/696979-final-chance-to-prevent-irreversible-climate-damage-slipping-away-scientists-warn",
+   "published": "2026-12-29T19:01:00Z",
+   "cells": {
+    "year": "y2026",
+    "share": "none",
+    "den": null,
+    "scope": false,
+    "w24": null,
+    "where": "first",
+    "p": 1
+   },
+   "quote": "19 of the 24 extreme weather events scientists studied […] 1:19 of the 24 extreme weather events scientists studied"
+  },
+  {
+   "id": "R08",
+   "outlet": "The Express Gazette",
+   "title": "Scientists warn world is running out of time to curb climate change",
+   "url": "https://www.express-gazette.com/climate-environment/scientists-warn-world-is-running-out-of-time-to-curb-climate-change-336659",
+   "published": "2026-12-29T00:38:36.346000Z",
+   "cells": {
+    "year": "y2026",
+    "share": "none",
+    "den": null,
+    "scope": false,
+    "w24": null,
+    "where": "first",
+    "p": 1
+   },
+   "quote": "19 of the 24 extreme weather events they examined […] 1:19 of the 24 extreme weather events they examined"
+  },
+  {
+   "id": "R14",
+   "outlet": "myRepublica",
+   "title": "'Climate change influenced 19 of 24 extreme weather events in 2026'",
+   "url": "https://myrepublica.nagariknetwork.com/news/climate-change-influenced-19-of-24-extreme-weather-events-in-2026-53-18.html",
+   "published": "2026-12-30T00:41:04Z",
+   "cells": {
+    "year": "y2026",
+    "share": "exact",
+    "den": true,
+    "scope": false,
+    "w24": null,
+    "where": "title",
+    "p": 1
+   },
+   "quote": "19 of the 24 extreme weather events studied across six continents […] 1:19 of the 24 extreme weather events studied | 3:Of the 24 extreme weather events analysed … 142 extreme weather events met its criteria"
+  },
+  {
+   "id": "R22",
+   "outlet": "Hindustan Times",
+   "title": "2026, the year in extreme weather and disasters, and the role climate change played",
+   "url": "https://www.hindustantimes.com/ht-explainers/year-ender-2026-on-disasters-nepal-flash-floods-venezuela-colombia-earthquake-europe-heatwave-impact-humanitarian-crisis-explained-101798623188311-amp.html",
+   "published": "2026-12-31T05:18:55Z",
+   "cells": {
+    "year": "y2026",
+    "share": "none",
+    "den": null,
+    "scope": false,
+    "w24": null,
+    "where": "first",
+    "p": 1
+   },
+   "quote": "19 of the 24 extreme weather events that scientists studied closely […] 1:19 of the 24 extreme weather events that scientists studied closely | 19:WWA chose the 24 from 142 that met its thresholds for impact"
+  },
+  {
+   "id": "R32",
+   "outlet": "Kettle News",
+   "title": "Study links climate change to 19 of 24 extreme weather events in 2026",
+   "url": "https://www.kettlenews.com/news/2026/12/31/study-links-climate-change-to-19-of-24-extreme-weather-events-in-2026",
+   "published": "2026-12-31T14:40:10.626390Z",
+   "cells": {
+    "year": "y2026",
+    "share": "exact",
+    "den": true,
+    "scope": false,
+    "w24": null,
+    "where": "title",
+    "p": 1
+   },
+   "quote": "World Weather Attribution examined 24 extreme weather events in 2026 and found clear signs of climate-change influence in 19 […] 1:World Weather Attribution examined 24 extreme weather events … in 19"
+  },
+  {
+   "id": "R42",
+   "outlet": "Standard Topic",
+   "title": "Researchers link climate change to 19 extreme weather events",
+   "url": "https://www.standardtopic.com/story/43713/world-weather-attribution-links-climate-change-to-19-extreme-events",
+   "published": "2026-12-29T09:06:45.662000Z",
+   "cells": {
+    "year": "y2026",
+    "share": "none",
+    "den": null,
+    "scope": false,
+    "w24": null,
+    "where": "later",
+    "p": 1
+   },
+   "quote": "significantly intensified at least 19 major extreme weather events in 2026 […] 1:19 of the 24 events it studied"
+  },
+  {
+   "id": "W55",
+   "outlet": "MonoScoops",
+   "title": "Climate change worsened 19 of 24 extreme events studied in 2026, attribution scientists find",
+   "url": "https://www.monoscoops.com/story/world-weather-attribution-extreme-events-climate-7f79dd94/",
+   "published": "2026-12-29T05:01:00Z",
+   "cells": {
+    "year": "y2026",
+    "share": "exact",
+    "den": true,
+    "scope": true,
+    "w24": null,
+    "where": "title",
+    "p": 1
+   },
+   "quote": "19 of the 24 extreme weather events studied in depth […] 1:19 of the 24 extreme weather events studied in depth | 3:logged 142 extreme events … trigger criteria | 4:researchers selected 24 events"
+  },
+  {
+   "id": "W57",
+   "outlet": "Climate Fact Checks",
+   "title": "Beyond El Niño: Climate Change and 2026’s Extreme Weather",
+   "url": "https://climatefactchecks.org/beyond-el-nino-climate-change-and-2026s-extreme-weather/",
+   "published": "2026-12-31T06:21:00Z",
+   "cells": {
+    "year": "y2026",
+    "share": "none",
+    "den": null,
+    "scope": false,
+    "w24": null,
+    "where": "first",
+    "p": 1
+   },
+   "quote": "19 of the 24 events studied across six continents […] 1:19 of the 24 events studied | 3:142 extreme weather events in 2026 that met their criteria … selected 24"
+  },
+  {
+   "id": "W60",
+   "outlet": "World Today News",
+   "title": "Climate Crisis 2026: Scientists Warn of Difficulty Describing Record Heat",
+   "url": "https://www.world-today-news.com/climate-crisis-2026-scientists-warn-difficulty-describing-record-heat/",
+   "published": "2026-12-31T10:58Z",
+   "cells": {
+    "year": "y2026",
+    "share": "none",
+    "den": null,
+    "scope": false,
+    "w24": null,
+    "where": "later",
+    "p": 6
+   },
+   "quote": "Global temperatures reached record highs in 2026 alongside severe weather events […] 6:Out of 24 extreme weather events examined by the network"
+  },
+  {
+   "id": "W70",
+   "outlet": "The Bridge",
+   "title": "Climate change signal found in 19 of 24 extreme weather events studied in 2026",
+   "url": "https://www.techbridges.org/en/the-bridge/articles/global-warming-19-extreme-weather-events-2026-wwa",
+   "published": "2026-12-29T19:00:40.601329Z",
+   "cells": {
+    "year": "y2026",
+    "share": "exact",
+    "den": true,
+    "scope": true,
+    "w24": null,
+    "where": "title",
+    "p": 1
+   },
+   "quote": "calls for looking beyond El Niño when assessing 2026 […] 1:examined 24 extreme events … These were selected events"
+  },
+  {
+   "id": "W105",
+   "outlet": "AMK News",
+   "title": "WWA Study Links Human-Caused Warming to 19 Major Extreme Events in 2026",
+   "url": "https://amk.news/article/wwa-study-links-human-caused-warming-to-19-major-extreme-events-in-2026",
+   "published": "2026-12-29T08:14:18Z",
+   "cells": {
+    "year": "y2026",
+    "share": "none",
+    "den": null,
+    "scope": false,
+    "w24": null,
+    "where": "later",
+    "p": 2
+   },
+   "quote": "Scientific evidence has now established a direct link […] 2:Researchers examined 24 of the year's most significant weather events"
+  },
+  {
+   "id": "W134",
+   "outlet": "Matrix49News",
+   "title": "Climate change behind 19 of 24 extreme events, WWA says",
+   "url": "https://news.matrix49.app/en/article/climate-change-19-of-24-extreme-weather-events-2026-wwa-report",
+   "published": "2026-12-29T07:33:53.219000Z",
+   "cells": {
+    "year": "y2026",
+    "share": "exact",
+    "den": true,
+    "scope": false,
+    "w24": null,
+    "where": "title",
+    "p": 1
+   },
+   "quote": "studied 24 extreme weather events on six continents in 2026 and found a climate change signal in 19 of them […] 1:studied 24 extreme weather events | 3:screened 142 events severe enough to consider and chose 24"
+  },
+  {
+   "id": "DS",
+   "outlet": "Daily Star",
+   "title": "'Godzilla El Niño' verdict issued by scientists as world 'could be running out of time'",
+   "url": "https://www.dailystar.co.uk/news/latest-news/scientists-issue-verdict-godzilla-el-38019854",
+   "published": "2026-12-29T10:53:58Z",
+   "cells": {
+    "year": "y2026",
+    "share": "none",
+    "den": null,
+    "scope": false,
+    "w24": null,
+    "where": "later",
+    "p": 9
+   },
+   "quote": "The world could be running out of time to stop climate change […] 9:The team looked at 24 extreme weather events from the year"
+  },
+  {
+   "id": "ww24",
+   "outlet": "WWA · Report p. 2, excerpt",
+   "title": "Nearly every event we studied in 2024",
+   "url": "https://spiral.imperial.ac.uk/server/api/core/bitstreams/627ce5e5-a6c4-4474-89f1-d3c0b6a472c9/content#page=2",
+   "published": "2024-12-27",
+   "context": true,
+   "cells": {
+    "year": "y2024",
+    "share": null,
+    "den": null,
+    "scope": null,
+    "w24": null,
+    "where": null,
+    "p": null
+   },
+   "quote": "Nearly every event we studied in 2024"
+  },
+  {
+   "id": "og24",
+   "outlet": "The Independent · Sharing title",
+   "title": "Climate change added 41 extra heat days and supercharged almost all disasters",
+   "url": "https://www.independent.co.uk/climate-change/news/2024-climate-change-heatwaves-hurricanes-storms-b2670536.html",
+   "published": "2024-12-30T06:53:55.000Z",
+   "context": true,
+   "cells": {
+    "year": "y2024",
+    "share": null,
+    "den": null,
+    "scope": null,
+    "w24": null,
+    "where": null,
+    "p": null
+   },
+   "quote": "Climate change added 41 extra heat days and supercharged almost all disasters"
+  },
+  {
+   "id": "tab24",
+   "outlet": "The Independent · Browser-tab title",
+   "title": "A year of deadly weather: Climate change added 41 extra heat days and supercharged almost all disasters | The Independent",
+   "url": "https://www.independent.co.uk/climate-change/news/2024-climate-change-heatwaves-hurricanes-storms-b2670536.html",
+   "published": "2024-12-30T06:53:55.000Z",
+   "context": true,
+   "cells": {
+    "year": "y2024",
+    "share": null,
+    "den": null,
+    "scope": null,
+    "w24": null,
+    "where": null,
+    "p": null
+   },
+   "quote": "A year of deadly weather: Climate change added 41 extra heat days and supercharged almost all disasters | The Independent"
+  },
+  {
+   "id": "dek24",
+   "outlet": "The Independent · Subheading",
+   "title": "Scientists say 26 of 29 most severe disasters this year were intensified by climate crisis",
+   "url": "https://www.independent.co.uk/climate-change/news/2024-climate-change-heatwaves-hurricanes-storms-b2670536.html",
+   "published": "2024-12-30T06:53:55.000Z",
+   "context": true,
+   "cells": {
+    "year": "y2024",
+    "share": null,
+    "den": null,
+    "scope": null,
+    "w24": null,
+    "where": null,
+    "p": null
+   },
+   "quote": "Scientists say 26 of 29 most severe disasters this year were intensified by climate crisis"
+  },
+  {
+   "id": "ww26",
+   "outlet": "WWA · Report p. 4, fig. 2",
+   "title": "In 2026 we studied 24 events on 6 continents. We found a climate change signal in 19 of these",
+   "url": "https://spiral.imperial.ac.uk/server/api/core/bitstreams/7ffcbbfd-7f1c-467d-9c55-f7e74458b82e/content#page=4",
+   "published": "2026-12-29",
+   "context": true,
+   "cells": {
+    "year": "y2026",
+    "share": null,
+    "den": null,
+    "scope": null,
+    "w24": null,
+    "where": null,
+    "p": null
+   },
+   "quote": "In 2026 we studied 24 events on 6 continents. We found a climate change signal in 19 of these"
+  },
+  {
+   "id": "site26",
+   "outlet": "WWA · Official page title",
+   "title": "Living on a shifting baseline: Extremes, El Niño and the humanitarian cost of severe weather in 2026",
+   "url": "https://www.worldweatherattribution.org/living-on-a-shifting-baseline-extremes-el-nino-and-the-humanitarian-cost-of-severe-weather-in-2026/",
+   "published": "2026-12-29",
+   "context": true,
+   "cells": {
+    "year": "y2026",
+    "share": null,
+    "den": null,
+    "scope": null,
+    "w24": null,
+    "where": null,
+    "p": null
+   },
+   "quote": "Living on a shifting baseline: Extremes, El Niño and the humanitarian cost of severe weather in 2026"
+  },
+  {
+   "id": "wire26",
+   "outlet": "Reuters · Video description",
+   "title": "The group said it found a climate change signal in 19 of the 24 extreme events it studied across six continents in 2026.",
+   "url": "https://www.reutersconnect.com/collection/video/new-report-says-el-nino-contributed-to-record-breaking-weather-and-climate-extremes-but-only-part-of-the-story/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1ZBNjQ5MzE4MTIyMDI2UlAx",
+   "published": "2026-12-29T06:18:25Z",
+   "context": true,
+   "cells": {
+    "year": "y2026",
+    "share": null,
+    "den": null,
+    "scope": null,
+    "w24": null,
+    "where": null,
+    "p": null
+   },
+   "quote": "The group said it found a climate change signal in 19 of the 24 extreme events it studied across six continents in 2026."
+  },
+  {
+   "id": "lead26",
+   "outlet": "The Independent · Opening sentence",
+   "title": "The climate crisis made four in five extreme weather events in 2026 more severe or more likely, according to a new report.",
+   "url": "https://www.independent.co.uk/climate-change/news/extreme-weather-2026-nepal-floods-indonesia-wildfires-b3109511.html",
+   "published": "2026-12-29T12:03:28.000Z",
+   "context": true,
+   "cells": {
+    "year": "y2026",
+    "share": null,
+    "den": null,
+    "scope": null,
+    "w24": null,
+    "where": null,
+    "p": null
+   },
+   "quote": "The climate crisis made four in five extreme weather events in 2026 more severe or more likely, according to a new report."
+  },
+  {
+   "id": "og26",
+   "outlet": "The Independent · Sharing title",
+   "title": "Four in five extreme weather events in 2026 linked to climate crisis",
+   "url": "https://www.independent.co.uk/climate-change/news/extreme-weather-2026-nepal-floods-indonesia-wildfires-b3109511.html",
+   "published": "2026-12-29T12:03:28.000Z",
+   "context": true,
+   "cells": {
+    "year": "y2026",
+    "share": null,
+    "den": null,
+    "scope": null,
+    "w24": null,
+    "where": null,
+    "p": null
+   },
+   "quote": "Four in five extreme weather events in 2026 linked to climate crisis"
+  }
+ ]
+}

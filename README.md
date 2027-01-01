@@ -20,4 +20,5 @@ Report text © PressFacet. Headlines and quotations belong to their publishers a
 
 ## Reports · 报告
 
+- 2026-12-30 · [The Independent exaggerated climate change: scientists said "nearly every event we studied", its browser tab said "almost all disasters"](four-in-five-2026-12-30/README.md)
 - 2026-12-15 · [BBC headlines downplayed Jacky Liang’s Chinese identity](jacky-liang-media-coverage/README.md)
