@@ -1,0 +1,16 @@
+{
+  "engine": "DuckDB RE2",
+  "match": "A OR (B AND C) OR D",
+  "fields": [
+    "title",
+    "excerpt",
+    "text",
+    "url"
+  ],
+  "rules": [
+    "(?i)\\b(liang|jiecai|jie[ -]?cai|jacky|gaddist|naizaya|fort hamilton|stop asian hate|asian lives matter|anti.asian|justice for jackie)\\b|梁杰财|梁傑財",
+    "(?i)subway|brooklyn|D train|MTA|new york city transit|[Tt]rafalgar [Ss]quare",
+    "(?i)chef|cook\\b|thanksgiving eve|42.year.old|stomp|beaten|beating|[Aa]sian (?:commun|hate|violence)|[Cc]hinese (?:immigrant|man)|murder|juvenile|12.year.old|platform.{0,20}(?:attack|assault)|attack.{0,20}platform|jackie",
+    "(?i)(?:[Cc]hinese|asian).{0,40}(?:march in london|london march|protest in london|trafalgar|nine elms)|(?:london|nine elms|trafalgar).{0,45}(?:asian hate|chinese chef|justice for jack)"
+  ]
+}

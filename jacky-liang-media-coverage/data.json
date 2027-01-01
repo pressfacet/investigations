@@ -1,0 +1,811 @@
+{
+  "publishers": {
+    "bbc": "BBC",
+    "guardian": "The Guardian",
+    "ft": "Financial Times",
+    "economist": "The Economist",
+    "sky-news": "Sky News",
+    "reuters": "Reuters",
+    "ap": "AP",
+    "fox-news": "Fox News",
+    "cnn": "CNN",
+    "abc-news-us": "ABC News",
+    "cbs-news": "CBS News",
+    "nbc-news": "NBC News",
+    "npr": "NPR",
+    "nyt": "The New York Times",
+    "nypost": "New York Post",
+    "wsj": "The Wall Street Journal",
+    "the-atlantic": "The Atlantic",
+    "newyorker": "The New Yorker",
+    "politico": "Politico",
+    "axios": "Axios",
+    "bloomberg": "Bloomberg",
+    "cnbc": "CNBC",
+    "business-insider": "Business Insider",
+    "fox-business": "Fox Business"
+  },
+  "coverage": {
+    "bbc": [
+      1277,
+      20,
+      "88.7%"
+    ],
+    "guardian": [
+      2162,
+      20,
+      "98.2%"
+    ],
+    "sky-news": [
+      18,
+      10,
+      "0%"
+    ],
+    "ft": [
+      545,
+      20,
+      "0%"
+    ],
+    "economist": [
+      276,
+      20,
+      "97.8%"
+    ],
+    "fox-news": [
+      2230,
+      20,
+      "99.5%"
+    ],
+    "abc-news-us": [
+      793,
+      20,
+      "99.7%"
+    ],
+    "cbs-news": [
+      464,
+      20,
+      "100%"
+    ],
+    "cnn": [
+      1139,
+      20,
+      "92.8%"
+    ],
+    "nbc-news": [
+      541,
+      20,
+      "75.6%"
+    ],
+    "npr": [
+      450,
+      20,
+      "61.8%"
+    ],
+    "cnbc": [
+      698,
+      20,
+      "1%"
+    ],
+    "fox-business": [
+      150,
+      18,
+      "2%"
+    ],
+    "nyt": [
+      2208,
+      20,
+      "97.2%"
+    ],
+    "wsj": [
+      1478,
+      20,
+      "89.9%"
+    ],
+    "politico": [
+      531,
+      20,
+      "80.2%"
+    ],
+    "the-atlantic": [
+      173,
+      19,
+      "100%"
+    ],
+    "nypost": [
+      105,
+      16,
+      "0%"
+    ],
+    "newyorker": [
+      156,
+      20,
+      "98.7%"
+    ],
+    "axios": [
+      200,
+      20,
+      "100%"
+    ],
+    "business-insider": [
+      153,
+      20,
+      "0.7%"
+    ],
+    "ap": [
+      2299,
+      20,
+      "100%"
+    ],
+    "reuters": [
+      3008,
+      20,
+      "81.5%"
+    ],
+    "bloomberg": [
+      4271,
+      20,
+      "92.8%"
+    ]
+  },
+  "sources": {
+    "2": {
+      "title": "Chef on life support after allegedly being beaten by teen and 12-year-old in NYC"
+    },
+    "3": {
+      "title": "Chef assaulted on New York City subway platform declared dead: Brooklyn DA"
+    },
+    "4": {
+      "title": "A fatal New York subway beating sparks a protest from China"
+    },
+    "5": {
+      "title": "Thousands march demanding justice for chef killed in New York City subway attack"
+    },
+    "8": {
+      "title": "Trump joins outcry for justice as 2 boys charged with murder in fatal subway beating"
+    },
+    "9": {
+      "title": "Why only 1 youth charged in NYC beating death is being prosecuted as an adult",
+      "quote": "the beating death of a Chinese chef"
+    },
+    "11": {
+      "title": "Mom of NYC subway beating victim hasn't been told he's dead: Family attorney"
+    },
+    "12": {
+      "title": "2 charged with murder in subway beating, but only 1 could go to prison. Here's why"
+    },
+    "13": {
+      "title": "Fundraiser for family of chef killed in NYC subway attack largest GoFundMe this year"
+    },
+    "15": {
+      "title": "Attorney of teen suspect in chef death blames victim during contentious hearing"
+    },
+    "16": {
+      "title": "Nationwide rallies honor NYC chef killed in brutal subway attack",
+      "quote": "a Chinese immigrant who was beaten to death"
+    },
+    "17": {
+      "title": "17-year-old suspect pleads not guilty in subway beating of chef Jie Cai 'Jacky' Liang"
+    },
+    "23": {
+      "title": "New Yorkers march across Brooklyn Bridge to honor Chinese chef killed on subway"
+    },
+    "25": {
+      "title": "A fatal New York subway beating sparks a protest from China"
+    },
+    "26": {
+      "title": "A Chinese chef's death in the US sparks online anger in China as Asian celebrities pay tribute"
+    },
+    "29": {
+      "title": "The brutal killing of a Chinese chef in NYC brings back COVID-era fears for Asian Americans"
+    },
+    "30": {
+      "title": "Why only 1 youth charged in the NYC beating death of a Chinese chef is being prosecuted as an adult",
+      "quote": "the beating death of a Chinese chef"
+    },
+    "33": {
+      "title": "Cousin of Chinese chef killed in New York says family is struggling to accept his death"
+    },
+    "34": {
+      "title": "New York City attorneys move to delay trial of youth arrested in subway violence that led to death"
+    },
+    "38": {
+      "title": "Judge declines to release girl accused in NYC subway clash that led to Chinese chef’s beating death"
+    },
+    "39": {
+      "title": "Vigil honors Liang Jiecai, fatally attacked on a New York City subway, in photos"
+    },
+    "40": {
+      "title": "NYC is on pace for its fewest murders since 1944. Liang Jiecai’s killing has muted the celebration"
+    },
+    "42": {
+      "title": "Nationwide rallies honor Chinese immigrant killed by youths in NYC subway attack",
+      "quote": "a Chinese immigrant who was brutally beaten to death"
+    },
+    "43": {
+      "title": "US rallies and vigils honor Chinese immigrant killed in New York subway attack, in photos"
+    },
+    "45": {
+      "title": "A 17-year-old charged in Brooklyn subway killing should be tried as an adult, judge says"
+    },
+    "52": {
+      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "quote": "a 42-year-old chef and Chinese immigrant",
+      "first": "New York march honours Chinese immigrant chef killed in brutal subway attack"
+    },
+    "53": {
+      "title": "What we know about New York subway killing of chef Liang Jie Cai",
+      "quote": "a 42-year-old Chinese immigrant"
+    },
+    "54": {
+      "title": "Charges against teen suspects in NYC killing of Liang Jie Cai upgraded to murder",
+      "quote": "Asian and Chinese American communities"
+    },
+    "55": {
+      "title": "Why two teens charged with murder in NY subway beating may face very different fates",
+      "quote": "a Chinese immigrant and chef"
+    },
+    "57": {
+      "title": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
+      "quote": "Asian-American community leaders",
+      "first": "Mamdani apologised for response to subway attack, community leaders say"
+    },
+    "58": {
+      "title": "How much crime is there on the New York City subway?",
+      "quote": "a 42-year-old Chinese immigrant"
+    },
+    "59": {
+      "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
+      "quote": "The brutal killing of a Chinese chef in New York City"
+    },
+    "60": {
+      "title": "Family of chef killed in NYC subway attack calls for unity as rallies honour him across US",
+      "quote": "stronger protections for Asian Americans",
+      "first": "Family of slain chef Liang Jie Cai, known as Jacky, calls for unity as rallies honour him across US"
+    },
+    "62": {
+      "title": "Teenager pleads not guilty to murder of chef in New York subway attack",
+      "quote": "the 42-year-old Chinese immigrant",
+      "first": "Teenager pleads not guilty in murder of Liang Jie Cai in New York subway attack"
+    },
+    "72": {
+      "title": "Trump Offers to Help NYC With Crime After Fatal Subway Attack"
+    },
+    "74": {
+      "title": "NYPD Adds 100 Officers to Subway After Deadly Brooklyn Attack"
+    },
+    "79": {
+      "title": "Trump Says He Called Xi About Killing of Chinese Man in New York"
+    },
+    "82": {
+      "title": "Citadel Securities’ Zhao Urges Mamdani to Address NYC Safety"
+    },
+    "83": {
+      "title": "Teen Accused in NYC Subway Beating Death to Be Tried as Adult"
+    },
+    "89": {
+      "title": "Fatal subway attack highlights surge in NYC felony assaults"
+    },
+    "90": {
+      "title": "Family of immigrant chef killed in NYC subway attack speaks out"
+    },
+    "91": {
+      "title": "Boy charged in subway attack \"wasn't being loved enough,\" neighbor says"
+    },
+    "93": {
+      "title": "NYC subway attack suspect had previous assault, gun, burglary arrests"
+    },
+    "98": {
+      "title": "Jacky Liang's family arrives in U.S. as supporters rally nationwide"
+    },
+    "103": {
+      "title": "12-year-old among three juveniles charged after Brooklyn chef dies from brutal subway attack"
+    },
+    "104": {
+      "title": "Community calls for justice after Brooklyn immigrant chef dies from brutal subway attack. Here’s what we know"
+    },
+    "105": {
+      "title": "Calls for justice after deadly attack on immigrant chef in New York"
+    },
+    "106": {
+      "title": "Lawyer says mother of chef killed in NYC has not been informed of his death"
+    },
+    "107": {
+      "title": "‘Pain & anguish’: Andrew Yang speaks out against anti-Asian hate crime after chef beaten to death in subway assault |…"
+    },
+    "108": {
+      "title": "Andrew Yang on NYC subway attack: ‘My hope is his death is not in vain’"
+    },
+    "109": {
+      "title": "Teenage boys face murder charges in death of Brooklyn chef. Just years apart in age, their fates could look very…"
+    },
+    "110": {
+      "title": "Trump calls for ‘retribution’ in New York subway beating death"
+    },
+    "111": {
+      "title": "Two teens charged with murder in deadly assault of Brooklyn chef on NYC subway"
+    },
+    "112": {
+      "title": "Flowers and prayers at vigil for murdered Brooklyn chef"
+    },
+    "113": {
+      "title": "Death of Chinese chef reignites fears of Anti-Asian aggression"
+    },
+    "114": {
+      "title": "Lawmakers hold moment of silence on House Floor for Brooklyn chef killed in subway attack | CNN Politics"
+    },
+    "115": {
+      "title": "Former NYC judge on teen suspect in subway attack facing possible 18-month sentence: ‘I don’t think it is acceptable’"
+    },
+    "117": {
+      "title": "A devoted, hardworking father, Chinese chef Jacky Liang dreamed of bringing his son to the US"
+    },
+    "118": {
+      "title": "Youth advocate who was formerly incarcerated shares his thoughts on the youngest NYC subway suspect"
+    },
+    "119": {
+      "title": "Girl charged in Chinese Chef’s death must remain in custody for now"
+    },
+    "120": {
+      "title": "Retracing NYC subway attack victim’s final day"
+    },
+    "121": {
+      "title": "Attorney for family of NYC subway attack victim speaks out"
+    },
+    "122": {
+      "title": "Rallies and vigils to be held coast-to-coast to demand justice in fatal NYC subway beating of Jacky Liang"
+    },
+    "123": {
+      "title": "NYC Asian community calls for action on violent crime"
+    },
+    "124": {
+      "title": "‘Hate crime against the human race\": NY lawmaker’s emotional response to fatal beating of Chef Jacky Liang"
+    },
+    "125": {
+      "title": "Teen charged in Jacky Liang’s killing faces arraignment Monday after a weekend of rallies"
+    },
+    "126": {
+      "title": "Jacky Liang’s killing sparks debate over NY laws for minors"
+    },
+    "127": {
+      "title": "17-year-old pleads not guilty, will be tried as adult in death of Chinese chef"
+    },
+    "128": {
+      "title": "Video from May shows youngest suspect in subway death punching a girl at school"
+    },
+    "129": {
+      "title": "New video shows moments before deadly NYC subway attack"
+    },
+    "130": {
+      "title": "Newly released video shows moments leading up to brutal subway attack of Jacky Liang"
+    },
+    "132": {
+      "title": "New video shows moments before Jacky Liang’s attack"
+    },
+    "133": {
+      "title": "NY governor announces $350 million in funding for subway safety after Jacky Liang’s death"
+    },
+    "138": {
+      "title": "MICHAEL RUIZ: Chef in coma after Thanksgiving Eve attack, young suspects, 12 and 17, arrested"
+    },
+    "140": {
+      "title": "MICHAEL RUIZ: Brooklyn prosecutors seek adult charges for teen in Thanksgiving assault that left chef in coma"
+    },
+    "141": {
+      "title": "Mamdani touts crime progress in response to brutal NYC subway beating that left chef on life support"
+    },
+    "143": {
+      "title": "MICHAEL RUIZ: Chef's Thanksgiving Eve beating exposes grim undercurrent in blue city's crime stats"
+    },
+    "144": {
+      "title": "MICHAEL RUIZ: State senator says New Yorkers must protect themselves after deadly Thanksgiving chef attack"
+    },
+    "145": {
+      "title": "WAI WAH CHIN: A slain Chinese chef's life should matter, even in Mamdani's NYC"
+    },
+    "146": {
+      "title": "Mayor Zohran Mamdani visits Jacky Liang's family after chef dies from subway attack injuries"
+    },
+    "147": {
+      "title": "Thousands march across Brooklyn Bridge, chant 'Where is Mamdani?' after chef's brutal death"
+    },
+    "148": {
+      "title": "‘Lost’ star Daniel Dae Kim rips Mamdani after brutal subway beating turned deadly"
+    },
+    "150": {
+      "title": "NYC councilwoman blasts ‘carefully choreographed’ Democratic response to chef’s killing"
+    },
+    "151": {
+      "title": "ELI STEELE: The march for Jacky Liang was a march for America"
+    },
+    "152": {
+      "title": "Joe Sweeny calls out media coverage of Chinese immigrant Brooklyn chef assaulted by teens"
+    },
+    "153": {
+      "title": "Daniel Penny accuses AOC of 'hiding like a rat' after chef's fatal NYC subway beating"
+    },
+    "154": {
+      "title": "Biden inaugural poet Amanda Gorman links Brooklyn chef's tragic murder to White supremacy"
+    },
+    "155": {
+      "title": "Trump offers immediate federal intervention in NYC following 42-year-old chef's fatal subway beating"
+    },
+    "156": {
+      "title": "ABC News draws backlash reporting Chinese chef 'succumbed to his injuries' after subway beating"
+    },
+    "157": {
+      "title": "Mamdani says Trump to secure visas for family of NYC subway homicide victim"
+    },
+    "160": {
+      "title": "NYC chef’s brutal killing reignites debate over Bragg’s pursuit of Daniel Penny: ‘Severe error in judgment’"
+    },
+    "161": {
+      "title": "Brooklyn chef Jacky Liang subway beating suspect faces upgraded murder charge"
+    },
+    "162": {
+      "title": "'The View' hosts call for New York juvenile law reform, blame parents after Jacky Liang subway attack death"
+    },
+    "163": {
+      "title": "Dems’ crime double standard on display in wake of Chinese migrant murder, lawmakers decry"
+    },
+    "164": {
+      "title": "AOC finally responds to NYC chef’s murder 12 days after attack following Daniel Penny callout"
+    },
+    "165": {
+      "title": "13-year-old suspect in Jacky Liang Brooklyn subway beating had 2 other open cases"
+    },
+    "166": {
+      "title": "Judge faces mounting calls to step aside after reportedly comforting teen suspect in fatal Jacky Liang beating"
+    },
+    "167": {
+      "title": "Trump demands 'retribution' after fatal NYC subway attack on chef: 'This kid is an animal'"
+    },
+    "168": {
+      "title": "Subway homicides tie NYC record during first year of Mamdani reign after chef's beating death"
+    },
+    "171": {
+      "title": "NY Dem who backed defunding police calls criticism a 'sickness' after chef's killing"
+    },
+    "172": {
+      "title": "Newsom draws criticism for addressing NYC chef’s murder 13 days after brutal subway beating"
+    },
+    "173": {
+      "title": "Podcast fires co-host after controversial racial remarks on Jacky Liang’s killing"
+    },
+    "174": {
+      "title": "Mamdani skips mention of deadly Brooklyn subway attack on chef Jacky Liang at 'Tax the Rich' rally"
+    },
+    "175": {
+      "title": "MICHAEL RUIZ: Congresswoman demands federal probe into chef's subway death, family seeks change in the system"
+    },
+    "176": {
+      "title": "American-born Team China Olympian Eileen Gu speaks out after fatal Jacky Liang beating"
+    },
+    "178": {
+      "title": "Mamdani leaves pointed question unanswered on slain chef after calling Penny verdict ‘not justice’"
+    },
+    "179": {
+      "title": "2020 Mamdani clip tying Asian Americans to ‘anti-Blackness’ resurfaces after Jacky Liang killing"
+    },
+    "184": {
+      "title": "Mamdani Tax the Rich rallygoers speak out on Jacky Liang's fatal NYC subway beating"
+    },
+    "186": {
+      "title": "Jacky Liang’s murder raises uncomfortable questions about public safety"
+    },
+    "189": {
+      "title": "Trump says juvenile suspect in fatal NYC subway beating of ‘wonderful’ Jacky Liang is a ‘sick kid’"
+    },
+    "190": {
+      "title": "NY magazine's 'racial hierarchy' rhetoric draws backlash in wake of fatal NYC subway beating"
+    },
+    "193": {
+      "title": "Ex-Giants player Jack Brewer demands crackdown after NYC subway killing: 'Stop funding this mess'"
+    },
+    "194": {
+      "title": "Stephen A Smith says he 'can't wait' to leave New York City after Jacky Liang subway murder"
+    },
+    "196": {
+      "title": "Supporters demand justice as teen suspects appear in court facing charges for Jacky Liang's subway death"
+    },
+    "197": {
+      "title": "Obama called out by Chinese social media users for silence on Jacky Liang's death"
+    },
+    "198": {
+      "title": "Family of slain subway victim Jacky Liang arrives in NYC after Trump approves visas, Mamdani says"
+    },
+    "199": {
+      "title": "Top NYC chefs rally to raise money for family of Jie Cai 'Jacky' Liang, Chinese chef fatally beaten in subway"
+    },
+    "201": {
+      "title": "AOC pushes back on Trump’s National Guard approach in wake of deadly NYC subway attack: ‘Challenging dynamic’"
+    },
+    "202": {
+      "title": "Jacky Liang Day: Asian Hollywood actors condemn subway attackers who killed Chinese chef"
+    },
+    "204": {
+      "title": "Killed NYC chef's family believes 'the system has failed them,' says 18-month max sentence is 'hard to accept'"
+    },
+    "205": {
+      "title": "Eileen Gu accuses influencer of bullying, harassment after backlash for delayed Jacky Liang response"
+    },
+    "207": {
+      "title": "Mamdani’s history of mourning inmates looms over his apology for delayed response to subway horror"
+    },
+    "208": {
+      "title": "Pirro calls to scrap age cutoffs for violent youth offenders after NYC chef subway killing"
+    },
+    "209": {
+      "title": "Trump working with Xi Jinping to help family of Jacky Liang visit US for funeral"
+    },
+    "210": {
+      "title": "Mamdani’s $150M response to chef’s killing mocked as tone-deaf"
+    },
+    "213": {
+      "title": "NYC teen enters plea on murder charge for deadly subway beating of Chinese chef Jacky Liang"
+    },
+    "215": {
+      "title": "Is an Asian inflection point finally here after Jacky Liang's killing?"
+    },
+    "216": {
+      "title": "NYC councilmember's Chinese takeout post to honor slain chef Jacky Liang accused of being 'performance art'"
+    },
+    "217": {
+      "title": "Guardian Angels' Curtis Sliwa criticizes NYC subway security strategy following fatal beating of Jacky Liang"
+    },
+    "218": {
+      "title": "Newly released subway video appears to show teens harass, surround Jacky Liang before fatal beating"
+    },
+    "219": {
+      "title": "Terrence Howard regrets blaming parents in Jacky Liang killing while Azealia Banks doubles down on racist rant"
+    },
+    "221": {
+      "title": "Lawyer for 15-year-old suspect claims Jacky Liang escalated deadly subway clash before beating death"
+    },
+    "225": {
+      "title": "Jacky Liang's killing: I won't blame all Black people, and I won't excuse the system"
+    },
+    "234": {
+      "title": "‘Senseless violence’: outrage builds after death of chef beaten in New York subway"
+    },
+    "237": {
+      "title": "Lawyer says there’s no evidence New York chef’s subway killing was a hate crime"
+    },
+    "241": {
+      "title": "New York subway killing of chef leaves Asian Americans reeling in grief and outrage: ‘We see ourselves in this story’"
+    },
+    "243": {
+      "title": "Trump seeks harsher sentences for minors after New York subway killing"
+    },
+    "244": {
+      "title": "Family of Jacky Jie Cai Liang urge people outraged after chef’s brutal killing to come together"
+    },
+    "246": {
+      "title": "A political blame game has emerged after New York City subway killing of Jacky Jie Cai Liang"
+    },
+    "247": {
+      "title": "Killing of Jacky Liang Jie Cai renews debate about trying children as adults"
+    },
+    "248": {
+      "title": "Subway is focus of New Yorkers’ crime fears after killing that shocked a city"
+    },
+    "249": {
+      "title": "More than 70 protests under way in honor of Jacky Jie Cai Liang, who was fatally attacked on New York…"
+    },
+    "251": {
+      "title": "Asian communities grapple with what ‘justice for Jacky’ actually looks like"
+    },
+    "254": {
+      "title": "New York to try 17-year-old as an adult for subway killing of Jacky Liang, judge rules"
+    },
+    "257": {
+      "title": "Daniel Dae Kim mourns chef fatally beaten on New York City subway"
+    },
+    "259": {
+      "title": "Chinese immigrant’s killing in NYC draws sorrow in his home village and across China"
+    },
+    "260": {
+      "title": "Charges against 17-year-old in subway attack of Brooklyn chef upgraded to murder"
+    },
+    "263": {
+      "title": "Oil burns, a sore back, long hours: How chef Liang ‘Jacky’ Jie Cai fed New York City before his violent…"
+    },
+    "264": {
+      "title": "Piecing together Liang Jie Cai’s life before his deadly subway beating"
+    },
+    "266": {
+      "title": "Why only one youth charged in the NYC beating death of a Chinese chef is being prosecuted as an adult"
+    },
+    "268": {
+      "title": "Cousin of Chinese chef killed in New York says family is struggling to accept his death"
+    },
+    "270": {
+      "title": "Trial delayed for teen accused of provoking chef’s fatal NYC subway attack"
+    },
+    "273": {
+      "title": "Trump says he spoke to Xi about killing of Chinese immigrant chef"
+    },
+    "276": {
+      "title": "Nationwide rallies planned for Liang Jie Cai, chef who died after Brooklyn subway beating"
+    },
+    "278": {
+      "title": "‘I could be Jacky’: Thousands march for Liang Jie Cai, chef who died after Brooklyn subway beating"
+    },
+    "279": {
+      "title": "Family of slain NYC chef arrives for funeral after joint effort by Trump and Mamdani"
+    },
+    "280": {
+      "title": "NYC mayor says there’s been ‘no evidence’ to suggest subway attack of NYC chef was a hate crime"
+    },
+    "282": {
+      "title": "A 17-year-old faces arraignment on murder charges in death of Liang Jie Cai"
+    },
+    "283": {
+      "title": "17-year-old will be tried as an adult in Liang ‘Jacky’ Jie Cai’s killing, judge rules as tears flow in court"
+    },
+    "285": {
+      "title": "Gov. Kathy Hochul boosts subway security amid concerns of NYC violence"
+    },
+    "291": {
+      "title": "Chinese chef's U.S. death sparks outrage in China as Asian stars pay tribute"
+    },
+    "293": {
+      "title": "Nationwide rallies to honor Jacky Liang, Chinese chef killed in the New York subway"
+    },
+    "311": {
+      "title": "Two Youths, 12 and 17, Charged With Attempted Murder in Subway Attack"
+    },
+    "320": {
+      "title": "Third Youth Charged With Attempted Murder in Brooklyn Subway Attack"
+    },
+    "324": {
+      "title": "Liang Jiecai’s Fatal Beating on Brooklyn Subway Platform Rekindles Passengers’ Fears"
+    },
+    "327": {
+      "title": "17-Year-Old Charged With Second-Degree Murder in Subway Killing"
+    },
+    "331": {
+      "title": "Two Deadly Train Attacks, Two Different Responses From Beijing"
+    },
+    "332": {
+      "title": "NYPD Deploying 100 More Officers to Patrol Subway After Deadly Attack on Brooklyn Chef"
+    },
+    "334": {
+      "title": "After Subway Attack, Fear of Violence Renews Among Asian Americans"
+    },
+    "337": {
+      "title": "Mamdani to Meet With Asian Leaders Over Safety Concerns After Fatal Subway Attack"
+    },
+    "338": {
+      "title": "A Chef’s Killing in New York Spurs a Debate Among Asians Nationwide"
+    },
+    "341": {
+      "title": "Liang Jiecai’s Killing Puts a Spotlight on New York’s Juvenile Justice Laws"
+    },
+    "347": {
+      "title": "How We Should Mourn Jacky Liang"
+    },
+    "348": {
+      "title": "The Subway Killing, and Asians’ Fears"
+    },
+    "349": {
+      "title": "Judge Keeps Teen Girl Charged in Subway Attack in Custody"
+    },
+    "350": {
+      "title": "What We Know About Liang Jiecai’s Fatal Subway Attack"
+    },
+    "354": {
+      "title": "New Yorkers Gather, With Candles and Song, for Liang Jiecai’s Vigil"
+    },
+    "355": {
+      "title": "Azealia Banks’s Show Is Canceled After Her Racist Posts About Liang"
+    },
+    "359": {
+      "title": "17-Year-Old Pleads Not Guilty to Murder in NYC Subway Attack on Jacky Liang"
+    },
+    "361": {
+      "title": "Long-Simmering Racial Tensions Rise After Fatal Subway Attack of Jacky Liang"
+    },
+    "363": {
+      "title": "Hochul to Add More Subway Gates to Deter Fare Evasion After Killing of Jacky Liang"
+    },
+    "367": {
+      "title": "Hochul and Mamdani boost security in NYC subway system after fatal stomping attack"
+    },
+    "368": {
+      "title": "Blanche suggests surge of federal law enforcement to NYC needed in wake of subway killing"
+    },
+    "373": {
+      "title": "New York City teens charged with murder on subway, China protests killing"
+    },
+    "375": {
+      "title": "New York boosts National Guard, police presence on subway after teens charged in killing"
+    },
+    "376": {
+      "title": "Trump says he spoke to Xi about killing of Chinese immigrant chef"
+    },
+    "378": {
+      "title": "Family of Chinese immigrant killed on New York subway has arrived in US, Trump says"
+    },
+    "379": {
+      "title": "Liang killing spurs talk on anti-Asian violence, NYC mayor tells NBC"
+    },
+    "380": {
+      "title": "17-year-old pleads not guilty to murder of Chinese immigrant in New York, media reports"
+    },
+    "383": {
+      "title": "Americans Are Stuck Riding the Same Subway Car Together"
+    },
+    "384": {
+      "title": "Why New York Sacrificed Its Safe Subways"
+    },
+    "397": {
+      "title": "Grand Jury Indicts 17-Year-Old on Murder Charge in Subway Beating Death"
+    },
+    "401": {
+      "title": "What We Know About the Fatal New York Subway Attack"
+    },
+    "403": {
+      "title": "Attorney General Blasts Mamdani Over Response to Fatal Subway Attack"
+    },
+    "405": {
+      "title": "Trump Calls for Tougher Sentences for Juveniles After Fatal NYC Subway Attack"
+    },
+    "408": {
+      "title": "Seconds on a Subway Platform and a Painful Reckoning for New York City"
+    },
+    "409": {
+      "title": "Trump Calls China’s Xi Jinping as Friction Emerges Ahead of Meeting Next Week"
+    },
+    "414": {
+      "title": "17-Year-Old Defendant in Subway Killing to Be Tried as Adult"
+    },
+    "415": {
+      "title": "Jacky Liang, Failing Families and Killer Kids"
+    },
+    "417": {
+      "title": "Justice for Jacky Liang"
+    }
+  },
+  "external": [
+    "https://www.youtube.com/watch?v=SMdLdLYBWlk",
+    "https://www.youtube.com/watch?v=7v-RGKEnXjw",
+    "https://www.theguardian.com/us-news/2026/dec/04/new-york-city-chef-dies-subway-station-attack",
+    "https://news.sky.com/story/boy-17-indicted-over-killing-of-chinese-chef-after-thousands-strong-protest-and-donald-trumps-offer-to-nyc-13621360",
+    "https://news.sky.com/story/family-of-chinese-chef-killed-in-subway-attack-arrive-in-us-trump-confirms-13623244",
+    "https://news.sky.com/video/protesters-march-through-new-york-over-killing-of-chef-13623295",
+    "https://www.itv.com/news/2026-12-07/17-year-old-indicted-on-murder-charges-subway-beating-death-of-chinese-chef",
+    "https://www.itv.com/news/2026-12-08/after-liang-jie-cais-killing-in-new-york-city-asian-communities-are-rattled",
+    "https://www.itv.com/news/2026-12-08/nypd-and-national-guard-step-up-patrols-after-death-of-liang-jie-cai",
+    "https://www.itv.com/news/2026-12-09/new-york-law-limits-prosecution-of-child-accused-in-death-of-chinese-chef",
+    "https://www.itv.com/news/2026-12-09/family-of-chinese-chef-killed-in-new-york-is-still-struggling-to-accept-his-death",
+    "https://www.itv.com/news/2026-12-10/2-set-for-court-in-ny-subway-violence-that-led-to-death",
+    "https://www.itv.com/news/2026-12-12/liang-jiecais-killing-has-muted-the-celebration-over-a-dropping-murder-rate-in-nyc",
+    "https://www.itv.com/news/2026-12-12/nationwide-rallies-honor-chinese-immigrant-killed-in-nyc-subway",
+    "https://www.itv.com/news/2026-12-14/17-year-old-to-be-arraigned-on-murder-charges-in-nyc-subway-beating-death",
+    "https://www.itv.com/news/2026-12-14/17-year-old-charged-in-brooklyn-subway-killing-to-be-tried-in-adult-court",
+    "https://www.independent.co.uk/news/world/americas/liang-jie-cai-death-new-york-chef-china-subway-b3097268.html",
+    "https://www.independent.co.uk/news/world/americas/crime/liang-jie-cai-indicted-murder-charge-teen-b3098381.html",
+    "https://www.independent.co.uk/news/world/americas/crime/liang-jie-cai-elderly-mom-nyc-subway-death-b3098869.html",
+    "https://www.independent.co.uk/news/world/americas/crime/liang-jiecai-new-york-subway-b3102276.html",
+    "https://www.independent.co.uk/news/world/americas/crime/jacky-liang-suspect-naizaya-gaddist-court-subway-killing-b3102522.html",
+    "https://www.independent.co.uk/bulletin/news/jacky-liang-suspects-subway-killing-court-b3102665.html",
+    "https://www.standard.co.uk/news/london/protest-trafalgar-square-murder-new-york-jacky-liang-b1308923.html",
+    "https://www.cbsnews.com/newyork/news/brooklyn-subway-assault-12-year-old-arrested/",
+    "https://abc7ny.com/post/nypd-seeks-suspect-train-attack-fort-hamilton-parkway/20095900/",
+    "https://abc7ny.com/jackyliang/",
+    "https://abc7ny.com/post/youngest-suspect-jacky-liang-killing-appear-family-court-outrage-grows/20127441/",
+    "https://abc7ny.com/post/jacky-liang-case-new-video-shows-moments-leading-deadly-subway-attack/20162462/",
+    "https://www.nbcnewyork.com/brooklyn/12-year-old-charged-brooklyn-subway-beating/6577658/",
+    "https://www.nbcnewyork.com/brooklyn/subway-rider-dies-brooklyn-subway-attack/6579776/",
+    "https://www.washingtonpost.com/nation/2026/12/07/17-year-old-indicted-murder-charge-new-york-beating-death-chinese-chef/",
+    "https://www.washingtonpost.com/national/2026/12/08/jacky-liang-new-york-subway-asian-american/02ad21b2-f34f-11f1-86fa-1c77a3d526b5_story.html",
+    "https://www.washingtonpost.com/world/2026/12/12/rallies-worldwide-honor-jacky-liang-chinese-chef-who-was-killed-ny-subway/",
+    "https://www.latimes.com/world-nation/story/2026-12-05/chef-dies-after-new-york-subway-attack-12-year-old-among-charged",
+    "https://www.latimes.com/california/story/2026-12-11/la-rally-planned-for-immigrant-chef-who-was-slain-on-nyc-subway",
+    "https://apnews.com/article/f436c9c9b65d2c1e8428286f1fcf9c81",
+    "https://international.caixin.com/m/2026-12-14/102515010.html",
+    "https://www.oushinet.com/static/content/qj/qjnews/2026-12-14/1582259684991484960.html",
+    "https://spectee.com/detail/190006",
+    "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/"
+  ]
+}
