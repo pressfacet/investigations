@@ -14,9 +14,9 @@ The skills and tools we use are in [pressfacet/factcheck](https://github.com/pre
 
 ## Terms · 许可
 
-Report text © PressFacet. Headlines and quotations belong to their publishers and are included for criticism and checking.
+The data we compiled is under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Report text © PressFacet. Headlines and quotations belong to their publishers and are included for criticism and checking.
 
-报告文字 © 新闻之镜。标题和摘录归原媒体所有，仅用于评论与核对。
+我们整理的数据采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 许可。报告文字 © 新闻之镜。标题和摘录归原媒体所有，仅用于评论与核对。
 
 ## Reports · 报告
 
