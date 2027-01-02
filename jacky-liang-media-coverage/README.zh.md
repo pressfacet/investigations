@@ -226,6 +226,8 @@ NO. 001 回到正文
 
 [200 条逐篇指标](https://pressfacet.com/data/001.csv) [来源、节选与版本](https://pressfacet.com/data/001.json) [GitHub 上的报告与数据](https://github.com/pressfacet/investigations/tree/main/jacky-liang-media-coverage) 逐条查证 [通用规范与 Skills](https://pressfacet.com/methods/#skills)
 
+我们整理的数据采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 许可，媒体的标题和引文除外。
+
 ### 两条取数路径
 
 Hidden Lines 以 24 家媒体为范围，按收录时间分天读取 news/wire/politics-business 和 news/wire/general。收录起点为 2026-11-25 00:00 UTC。核对子请求和检查点，11 月 27 日与 12 月 5 日失败的整日请求各拆成 8 个三小时段。上次漏查 BBC 正是因为前一路报错，2,053 条 BBC 原始记录全在该路。
@@ -288,6 +290,8 @@ bbc_ 五列仅用于 BBC，分别记录正文是否交代中国背景、厨师�
 ## 原文证据
 
 [CSV](https://pressfacet.com/data/001.csv)
+
+我们整理的数据采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 许可，媒体的标题和引文除外。
 
 按文章发布时间排序（UTC）。标题最多展示前 20 个词，点击英文标题访问媒体原文。视频、评论和图集单列，不进主表。
 

@@ -226,6 +226,8 @@ This exploratory review used one AI coding pass. The skills were documented afte
 
 [200 coded records](https://pressfacet.com/data/001.csv) [Sources and versions](https://pressfacet.com/data/001.json) [Report and data on GitHub](https://github.com/pressfacet/investigations/tree/main/jacky-liang-media-coverage) Evidence [Protocol and skills](https://pressfacet.com/en/methods/#skills)
 
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) covers the data we compiled, not the outlets’ headlines and quotes.
+
 ### Two collection paths
 
 Hidden Lines For 24 outlets, use daily arrival windows starting November 25, 2026 at 00:00 UTC on news/wire/politics-business and news/wire/general. Check each result and checkpoint. Failed November 27 and December 5 days were split into eight three-hour windows each. All 2,053 BBC records came from the first feed, which failed in an earlier run.
@@ -288,6 +290,8 @@ Both photographs by Yang Li were resized, cropped and shown in grayscale under C
 ## Source records
 
 [CSV](https://pressfacet.com/data/001.csv)
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) covers the data we compiled, not the outlets’ headlines and quotes.
 
 Publication times in UTC. Follow each headline excerpt (up to 20 words) to the source. Videos, opinion and galleries are outside the main set.
 
